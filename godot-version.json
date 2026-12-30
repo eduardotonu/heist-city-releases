@@ -1,0 +1,12 @@
+{
+  "version": "2.3.1",
+  "url": "https://github.com/eduardotonu/heist-city-releases/raw/main/HeistCity-Setup.exe",
+  "url_mac": "https://github.com/eduardotonu/heist-city-releases",
+  "update": {
+    "windows": "update/2.3.1/windows.json",
+    "macos": "update/2.3.1/macos.json"
+  },
+  "setup": "HeistCity-Setup.exe",
+  "setup_size": 29103411,
+  "setup_sha256": "8266e9171336ec569878d9166116dccc1e976e8fc5d6e73cfa64de038b91cecf"
+}
